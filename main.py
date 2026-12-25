@@ -1,3 +1,4 @@
+"""Print one short text from an empty desk mug."""
 entry = "Priya, it's 3 PM. Your calendar says 'deep work' till 4. I've watched you shop for socks for 40 minutes. Refill me, and I'll keep your secret."
 print(entry)
 
